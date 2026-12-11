@@ -16,6 +16,7 @@ import AdminPage from "./pages/AdminPage";
 import Footer from "./components/Footer";
 import Hero from "./components/Hero";
 import LandingPage from "./pages/LandingPage";
+import ApplicantIpos from "./pages/ApplicantIpos";
 
 function Protected({ children }) {
   return (
@@ -108,6 +109,13 @@ export default function App() {
                 </Protected>
               }
             />
+
+            {/* Applicant */}
+
+            <Route
+  path="/applicant-ipos"
+  element={<ApplicantIpos />}
+/>
 
             {/* Admin */}
             <Route
